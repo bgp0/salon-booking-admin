@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Lumière Salon — Beauty, Hair &amp; Self-Care Booking</title>
+<meta name="description" content="Lumière Salon is a fictional beauty salon demo with a services catalogue, stylist profiles, appointment booking and an admin panel. Built with HTML, CSS and vanilla JavaScript.">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<a class="skip-link" href="#services">Skip to services</a>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a class="brand" href="#top" aria-label="Lumière Salon home">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span>Lumière <em>Salon</em></span>
+    </a>
+    <button id="navToggle" class="nav-toggle" aria-expanded="false" aria-controls="mainNav" aria-label="Open navigation menu">☰</button>
+    <nav id="mainNav" class="main-nav" aria-label="Main navigation">
+      <a href="#about">About</a>
+      <a href="#services">Services</a>
+      <a href="#stylists">Stylists</a>
+      <a href="#book">Book</a>
+      <a href="#my-bookings">My bookings</a>
+      <a href="#faq">FAQ</a>
+      <button id="adminOpenBtn" class="btn btn-ghost btn-small" type="button">Admin</button>
+      <a class="btn btn-primary btn-small" href="#book">Book now</a>
+    </nav>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero">
+    <div class="container hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow">Hair · Nails · Skin · Makeup</p>
+        <h1>Look luminous.<br>Feel like <span class="accent">yourself</span> again.</h1>
+        <p class="hero-lead">A calm, elegant salon for hair, nails, skin and makeup — browse services, choose your stylist, and book your appointment in under a minute.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#book">Book an appointment</a>
+          <a class="btn btn-outline" href="#services">Browse services</a>
+        </div>
+        <ul class="hero-stats" aria-label="Salon highlights">
+          <li><strong>12+</strong><span>services</span></li>
+          <li><strong>4</strong><span>expert stylists</span></li>
+          <li><strong>4.9★</strong><span>average rating</span></li>
+        </ul>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <div class="arch arch-main">
+          <svg viewBox="0 0 240 340" role="presentation">
+            <defs>
+              <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#f2b8cc"/><stop offset="1" stop-color="#a34a6b"/></linearGradient>
+              <linearGradient id="g2" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#7a3b5e"/><stop offset="1" stop-color="#4a2138"/></linearGradient>
+            </defs>
+            <circle cx="120" cy="118" r="86" fill="none" stroke="#ffffff" stroke-opacity=".55" stroke-width="2"/>
+            <circle cx="120" cy="118" r="64" fill="none" stroke="#ffffff" stroke-opacity=".4" stroke-width="1.5" stroke-dasharray="3 7"/>
+            <g fill="url(#g1)">
+              <ellipse cx="120" cy="66" rx="24" ry="44"/>
+              <ellipse cx="120" cy="66" rx="24" ry="44" transform="rotate(60 120 118)"/>
+              <ellipse cx="120" cy="66" rx="24" ry="44" transform="rotate(120 120 118)"/>
+              <ellipse cx="120" cy="66" rx="24" ry="44" transform="rotate(180 120 118)"/>
+              <ellipse cx="120" cy="66" rx="24" ry="44" transform="rotate(240 120 118)"/>
+              <ellipse cx="120" cy="66" rx="24" ry="44" transform="rotate(300 120 118)"/>
+            </g>
+            <circle cx="120" cy="118" r="21" fill="#c9a24b"/>
+            <circle cx="120" cy="118" r="9" fill="#fdf8f4"/>
+            <path d="M120 196v86" stroke="url(#g2)" stroke-width="7" stroke-linecap="round"/>
+            <path d="M120 238c-30 2-48-14-54-38 28-2 48 12 54 38z" fill="#5e8a7a"/>
+            <path d="M120 262c30 2 48-14 54-38-28-2-48 12-54 38z" fill="#7a3b5e"/>
+            <text x="52" y="52" font-size="26" fill="#7a3b5e">✦</text>
+            <text x="176" y="196" font-size="20" fill="#c9a24b">✦</text>
+            <text x="40" y="300" font-size="18" fill="#c98aa6">✦</text>
+          </svg>
+        </div>
+        <div class="arch arch-small arch-a">✂</div>
+        <div class="arch arch-small arch-b">✦</div>
+        <div class="hero-badge">Open today<br><strong>10:00 – 22:00</strong></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT / HOURS -->
+  <section id="about" class="section">
+    <div class="container about-grid">
+      <div>
+        <p class="eyebrow">About Lumière</p>
+        <h2>A quieter kind of beauty appointment</h2>
+        <p>Lumière was imagined as the opposite of a rushed salon visit: unhurried consultations, honest advice about what your hair and skin actually need, and stylists who remember how you like things. Every appointment starts with a short consultation and a drink on us.</p>
+        <ul class="check-list">
+          <li>Consultation included with every service</li>
+          <li>Premium, cruelty-free product ranges</li>
+          <li>Transparent pricing — no surprises at the till</li>
+          <li>Easy rebooking and free cancellation up to 3 hours before</li>
+        </ul>
+      </div>
+      <aside class="hours-card" aria-label="Opening hours">
+        <h3>Opening hours</h3>
+        <ul class="hours-list">
+          <li><span>Saturday – Thursday</span><strong>10:00 AM – 10:00 PM</strong></li>
+          <li><span>Friday</span><strong>2:00 PM – 10:00 PM</strong></li>
+          <li><span>Public holidays</span><strong>By appointment</strong></li>
+        </ul>
+        <p class="muted">Last booking starts one hour before closing. Walk-ins welcome when a chair is free.</p>
+        <a class="btn btn-primary btn-block" href="#book">Reserve your chair</a>
+      </aside>
+    </div>
+  </section>
+
+  <!-- SERVICES -->
+  <section id="services" class="section section-alt">
+    <div class="container">
+      <div class="section-head">
+        <div>
+          <p class="eyebrow">Services &amp; prices</p>
+          <h2>Choose your ritual</h2>
+        </div>
+        <div class="search-box">
+          <label class="sr-only" for="serviceSearch">Search services</label>
+          <input id="serviceSearch" type="search" placeholder="Search services… e.g. balayage" autocomplete="off">
+        </div>
+      </div>
+      <div id="categoryFilters" class="filter-row" role="group" aria-label="Filter services by category"></div>
+      <p id="servicesCount" class="muted" aria-live="polite"></p>
+      <div id="servicesGrid" class="services-grid"></div>
+      <p id="servicesEmpty" class="empty-state" hidden>No services match your search. Try a different word or category.</p>
+    </div>
+  </section>
+
+  <!-- STYLISTS -->
+  <section id="stylists" class="section">
+    <div class="container">
+      <p class="eyebrow">Meet the team</p>
+      <h2>Stylists who listen first</h2>
+      <div id="stylistsGrid" class="stylists-grid"></div>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="book" class="section section-alt">
+    <div class="container booking-grid">
+      <div>
+        <p class="eyebrow">Book online</p>
+        <h2>Book your appointment</h2>
+        <p>Pick a service, a stylist (or let us match you), and a time that suits you. You will get a booking reference instantly — no account needed.</p>
+        <ol class="steps">
+          <li><strong>1.</strong> Choose service &amp; stylist</li>
+          <li><strong>2.</strong> Pick a date &amp; available time</li>
+          <li><strong>3.</strong> Add your name &amp; phone — done</li>
+        </ol>
+        <p class="muted small">Greyed-out times are already taken. Your own bookings are blocked automatically so you cannot double-book the same slot.</p>
+      </div>
+
+      <form id="bookingForm" class="card form-card" novalidate>
+        <div class="field">
+          <label for="bookingService">Service *</label>
+          <select id="bookingService" required></select>
+        </div>
+        <div class="field">
+          <label for="bookingStylist">Stylist</label>
+          <select id="bookingStylist"></select>
+        </div>
+        <div class="field">
+          <label for="bookingDate">Date *</label>
+          <input id="bookingDate" type="date" required>
+        </div>
+        <div class="field">
+          <span class="field-label" id="slotsLabel">Available times *</span>
+          <div id="slotsGrid" class="slots-grid" role="group" aria-labelledby="slotsLabel"></div>
+          <p id="slotsHint" class="muted small"></p>
+        </div>
+        <div class="form-row">
+          <div class="field">
+            <label for="bookingName">Your name *</label>
+            <input id="bookingName" type="text" placeholder="e.g. Sara Ahmed" autocomplete="name">
+          </div>
+          <div class="field">
+            <label for="bookingPhone">Phone *</label>
+            <input id="bookingPhone" type="tel" placeholder="e.g. 0100 123 4567" autocomplete="tel">
+          </div>
+        </div>
+        <p id="bookingSummary" class="booking-summary" aria-live="polite"></p>
+        <p id="bookingError" class="form-error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-block" type="submit">Confirm booking</button>
+      </form>
+    </div>
+
+    <div class="container" id="my-bookings">
+      <div id="confirmationBox" class="confirmation" hidden></div>
+      <h3 class="my-bookings-title">My bookings <span class="muted small">(saved on this device)</span></h3>
+      <div id="myBookingsList"></div>
+      <p id="myBookingsEmpty" class="empty-state">No bookings yet. Your confirmed appointments will appear here.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section">
+    <div class="container narrow">
+      <p class="eyebrow">Good to know</p>
+      <h2>Frequently asked questions</h2>
+      <div id="faqList" class="faq-list"></div>
+    </div>
+  </section>
+
+  <!-- CONTACT -->
+  <section id="contact" class="section section-alt">
+    <div class="container contact-grid">
+      <div>
+        <h2>Visit us</h2>
+        <p><strong>Lumière Salon</strong><br>14 Rosewood Lane, Zamalek<br>Cairo, Egypt</p>
+        <p>Phone: <a href="tel:+201001234567">+20 100 123 4567</a><br>Email: <a href="mailto:hello@lumiere-salon.example">hello@lumiere-salon.example</a></p>
+      </div>
+      <div>
+        <h3>Good to know</h3>
+        <ul class="check-list">
+          <li>Free cancellation up to 3 hours before your slot</li>
+          <li>Please arrive 5 minutes early for your consultation</li>
+          <li>Card and cash accepted</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="container footer-inner">
+    <p><strong>Lumière Salon</strong> — hair, nails, skin &amp; makeup.</p>
+    <p class="muted small">Demo project: Lumière Salon, its stylists, prices and bookings are fictional. Bookings are stored only in your browser (localStorage) and are not sent anywhere. No real appointment is made.</p>
+    <p class="muted small">Built with HTML, CSS &amp; vanilla JavaScript · <button id="adminOpenBtnFooter" class="link-btn" type="button">Admin login</button></p>
+  </div>
+</footer>
+
+<!-- ADMIN LOGIN MODAL -->
+<div id="adminLoginModal" class="modal" hidden role="dialog" aria-modal="true" aria-labelledby="adminLoginTitle">
+  <div class="modal-backdrop" data-close-login></div>
+  <div class="modal-card">
+    <button class="modal-close" type="button" data-close-login aria-label="Close admin login">✕</button>
+    <h2 id="adminLoginTitle">Admin login</h2>
+    <p class="muted">Manage services and view bookings made on this device.</p>
+    <form id="adminLoginForm" novalidate>
+      <div class="field">
+        <label for="adminPin">Admin PIN</label>
+        <input id="adminPin" type="password" inputmode="numeric" placeholder="Enter PIN" autocomplete="off">
+      </div>
+      <p class="muted small">Demo PIN: <strong>1234</strong> (shown here on purpose for this demo)</p>
+      <p id="adminLoginError" class="form-error" role="alert" hidden>Incorrect PIN. Please try again.</p>
+      <button class="btn btn-primary btn-block" type="submit">Open admin panel</button>
+    </form>
+  </div>
+</div>
+
+<!-- ADMIN PANEL -->
+<div id="adminPanel" class="admin-panel" hidden role="dialog" aria-modal="true" aria-labelledby="adminPanelTitle">
+  <div class="admin-inner">
+    <div class="admin-head">
+      <div>
+        <p class="eyebrow">Lumière Salon</p>
+        <h2 id="adminPanelTitle">Admin panel</h2>
+      </div>
+      <div class="admin-head-actions">
+        <button id="adminResetBtn" class="btn btn-outline btn-small" type="button">Reset services to defaults</button>
+        <button id="adminLogoutBtn" class="btn btn-primary btn-small" type="button">Log out</button>
+      </div>
+    </div>
+    <p id="adminNotice" class="admin-notice" aria-live="polite"></p>
+
+    <div class="admin-grid">
+      <section class="card" aria-labelledby="adminServiceFormTitle">
+        <h3 id="adminServiceFormTitle">Add a service</h3>
+        <form id="adminServiceForm" novalidate>
+          <input id="adminServiceId" type="hidden">
+          <div class="field">
+            <label for="adminServiceName">Service name *</label>
+            <input id="adminServiceName" type="text" placeholder="e.g. Keratin Treatment">
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="adminServiceCategory">Category *</label>
+              <select id="adminServiceCategory">
+                <option>Hair</option>
+                <option>Nails</option>
+                <option>Skin &amp; Facials</option>
+                <option>Makeup</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="adminServiceIcon">Icon</label>
+              <select id="adminServiceIcon">
+                <option value="✂">✂ Scissors</option>
+                <option value="✦">✦ Sparkle</option>
+                <option value="❀">❀ Flower</option>
+                <option value="♡">♡ Heart</option>
+                <option value="☾">☾ Moon</option>
+                <option value="✿">✿ Blossom</option>
+              </select>
+            </div>
+          </div>
+          <div class="form-row">
+            <div class="field">
+              <label for="adminServicePrice">Price (EGP) *</label>
+              <input id="adminServicePrice" type="number" min="0" step="10" placeholder="450">
+            </div>
+            <div class="field">
+              <label for="adminServiceDuration">Duration (minutes) *</label>
+              <input id="adminServiceDuration" type="number" min="5" step="5" placeholder="60">
+            </div>
+          </div>
+          <div class="field">
+            <label for="adminServiceDesc">Description *</label>
+            <textarea id="adminServiceDesc" rows="3" placeholder="What is included, who it suits…"></textarea>
+          </div>
+          <p id="adminServiceError" class="form-error" role="alert" hidden></p>
+          <div class="form-actions">
+            <button id="adminServiceSubmit" class="btn btn-primary" type="submit">Add service</button>
+            <button id="adminServiceCancelEdit" class="btn btn-outline" type="button" hidden>Cancel edit</button>
+          </div>
+        </form>
+      </section>
+
+      <section class="card" aria-labelledby="adminServicesTitle">
+        <h3 id="adminServicesTitle">Services (<span id="adminServicesCount">0</span>)</h3>
+        <div id="adminServicesList" class="admin-list"></div>
+      </section>
+    </div>
+
+    <section class="card admin-bookings" aria-labelledby="adminBookingsTitle">
+      <h3 id="adminBookingsTitle">Bookings on this device (<span id="adminBookingsCount">0</span>)</h3>
+      <div id="adminBookingsList" class="admin-list"></div>
+      <p id="adminBookingsEmpty" class="empty-state">No bookings yet on this device.</p>
+    </section>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>
